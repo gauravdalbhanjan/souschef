@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="64" height="64" role="img" aria-label="SousChef"><defs><clipPath id="r"><rect width="1000" height="1000" rx="220"/></clipPath></defs><g clip-path="url(#r)"><rect width="1000" height="1000" fill="#FF2A00"/>
-    <rect width="1000" height="1000" fill="#FF2A00"/>
-    <path d="M 274 438 L -5 556 L -5 771 L 14 832 L 66 694 L 52 656 L 96 641 C 143 554 205 486 274 438 Z" fill="#FFE7A3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="64" height="64" role="img" aria-label="SousChef"><defs><clipPath id="r"><rect width="1000" height="1000" rx="220"/></clipPath></defs><g clip-path="url(#r)"><rect width="1000" height="1000" fill="#182031"/>
+    <rect width="1000" height="1000" fill="#182031"/>
+    <path d="M 274 438 L -5 556 L -5 771 L 14 832 L 66 694 L 52 656 L 96 641 C 143 554 205 486 274 438 Z" fill="#F59E0B"/>
     <path d="M -5 1005
     C 15 745 108 518 298 424
     C 340 403 382 387 416 376
@@ -8,17 +8,17 @@
     C 513 437 516 455 505 478
     L 484 521
     L 382 643
-    L 288 1005 Z" fill="#FFE7A3"/>
-    <path d="M 284 432 C 122 528 38 726 -2 958" fill="none" stroke="#FF2A00" stroke-width="8.5" stroke-linecap="round"/>
-    <ellipse cx="482" cy="456" rx="10" ry="12" transform="rotate(14 482 456)" fill="#FF2A00"/>
-    <ellipse cx="332" cy="732" rx="9.5" ry="12" transform="rotate(14 332 732)" fill="#FF2A00"/>
-    <ellipse cx="293" cy="890" rx="9.5" ry="12" transform="rotate(14 293 890)" fill="#FF2A00"/>
+    L 288 1005 Z" fill="#F59E0B"/>
+    <path d="M 284 432 C 122 528 38 726 -2 958" fill="none" stroke="#182031" stroke-width="8.5" stroke-linecap="round"/>
+    <ellipse cx="482" cy="456" rx="10" ry="12" transform="rotate(14 482 456)" fill="#182031"/>
+    <ellipse cx="332" cy="732" rx="9.5" ry="12" transform="rotate(14 332 732)" fill="#182031"/>
+    <ellipse cx="293" cy="890" rx="9.5" ry="12" transform="rotate(14 293 890)" fill="#182031"/>
     <path d="M 452 364
     L 468 349
     C 480 361 493 367 506 367
     C 514 385 526 396 546 402
     L 516 440
-    C 515 412 501 392 452 364 Z" fill="#FFE7A3"/>
+    C 515 412 501 392 452 364 Z" fill="#F59E0B"/>
     <path fill-rule="evenodd" d="
     M 492 238
     L 568 192
@@ -55,8 +55,8 @@
     C 488 324 486 328 489 331
     C 494 335 501 332 502 325
     C 503 320 501 316 498 313
-    Z" fill="#FFE7A3"/>
-    <path d="M 558 240 C 570 250 581 251 580 238 C 579 230 574 222 570 217" fill="none" stroke="#FF2A00" stroke-width="7.5" stroke-linecap="round"/>
+    Z" fill="#F59E0B"/>
+    <path d="M 558 240 C 570 250 581 251 580 238 C 579 230 574 222 570 217" fill="none" stroke="#182031" stroke-width="7.5" stroke-linecap="round"/>
     <path d="M 424 233
     L 416 226
     C 394 242 365 258 345 236
@@ -68,8 +68,8 @@
     L 552 156
     L 566 184
     L 439 262
-    Z" fill="#FFE7A3"/>
-    <path d="M 422 225 C 446 211 467 193 486 171" fill="none" stroke="#FF2A00" stroke-width="7.5" stroke-linecap="round"/>
+    Z" fill="#F59E0B"/>
+    <path d="M 422 225 C 446 211 467 193 486 171" fill="none" stroke="#182031" stroke-width="7.5" stroke-linecap="round"/>
     <path d="M 312 469
     C 335 460 361 462 387 476
     L 620 607
@@ -78,9 +78,9 @@
     L 683 754
     L 274 595
     L 274 495
-    Z" fill="#FFE7A3"/>
-    <path d="M 312 469 C 335 460 361 462 387 476 L 484 531" fill="none" stroke="#FF2A00" stroke-width="8.5" stroke-linecap="round"/>
-    <path d="M 274 595 L 385 643" fill="none" stroke="#FF2A00" stroke-width="8.5" stroke-linecap="round"/>
+    Z" fill="#F59E0B"/>
+    <path d="M 312 469 C 335 460 361 462 387 476 L 484 531" fill="none" stroke="#182031" stroke-width="8.5" stroke-linecap="round"/>
+    <path d="M 274 595 L 385 643" fill="none" stroke="#182031" stroke-width="8.5" stroke-linecap="round"/>
     <path d="M 702 415
     L 713 383
     C 702 364 696 344 693 326
@@ -92,7 +92,7 @@
     C 874 201 886 206 883 213
     C 851 258 794 333 768 370
     C 757 386 750 404 743 428
-    Z" fill="#FFE7A3"/>
-    <path d="M 796 266 C 800 250 806 235 812 229 C 816 225 822 229 819 235 C 814 244 808 255 804 261 Z" fill="#FFE7A3"/>
-    <path d="M 816 250 C 824 234 834 221 843 215 C 848 212 853 216 849 221 C 841 229 831 239 823 246 Z" fill="#FFE7A3"/>
+    Z" fill="#F59E0B"/>
+    <path d="M 796 266 C 800 250 806 235 812 229 C 816 225 822 229 819 235 C 814 244 808 255 804 261 Z" fill="#F59E0B"/>
+    <path d="M 816 250 C 824 234 834 221 843 215 C 848 212 853 216 849 221 C 841 229 831 239 823 246 Z" fill="#F59E0B"/>
 </g></svg>

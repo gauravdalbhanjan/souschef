@@ -7,7 +7,7 @@ import { glass, glassField, T, PAD } from '../theme'
 import { YELLOW, YELLOW_FG, ThemeToggle } from './Ambient'
 import { Logo } from './SplashScreen'
 import { ProSignupLink } from './ProSignup'
-import { PRO, TIER } from '../lib/features.js'
+import { PRO } from '../lib/features.js'
 
 const lockedField = { ...glassField, '& .MuiInputBase-root.Mui-disabled': { cursor: 'not-allowed' }, '& .MuiInputBase-input.Mui-disabled': { cursor: 'not-allowed' } }
 
@@ -23,6 +23,22 @@ export default function LoginPage({ onGuest }) {
           <Typography sx={{ color: 'var(--fg)', fontWeight: 800, fontSize: `${T.heading + 4}px` }}>Welcome</Typography>
         </Box>
 
+        {/* Primary: the way into SousChef Lite */}
+        <Button type="button" fullWidth onClick={onGuest} disableFocusRipple
+          sx={{ background: YELLOW, color: YELLOW_FG, borderRadius: '30px', textTransform: 'none', fontWeight: 800, fontSize: `${T.title + 3}px`, py: `${PAD * 1.5}px`,
+            '&:hover': { background: 'var(--accent-strong)' }, '&:focus-visible': { outline: '2px solid var(--fg)', outlineOffset: 2 } }}>
+          Try SousChef Lite &mdash; no account needed
+        </Button>
+        <Typography sx={{ color: 'var(--text-2)', fontSize: `${T.sub}px`, textAlign: 'center', mt: `-${PAD}px` }}>
+          No account needed. Your kitchen is saved on this device.
+        </Typography>
+
+        <Box sx={{ display: 'flex', alignItems: 'center', gap: `${PAD}px` }}>
+          <Box sx={{ flex: 1, height: '1px', background: 'rgba(var(--ink),0.12)' }} />
+          <Typography sx={{ color: 'var(--text-3)', fontSize: `${T.sub}px` }}>or</Typography>
+          <Box sx={{ flex: 1, height: '1px', background: 'rgba(var(--ink),0.12)' }} />
+        </Box>
+
         {/* Pro: email sign-in (locked in Lite) */}
         <Box component="fieldset" disabled={locked} aria-describedby="login-locked"
           sx={{ border: 0, m: 0, p: 0, minWidth: 0, display: 'flex', flexDirection: 'column', gap: `${PAD * 2}px`, opacity: locked ? 0.7 : 1 }}>
@@ -36,22 +52,6 @@ export default function LoginPage({ onGuest }) {
           </Button>
         </Box>
         {locked && <Box id="login-locked" sx={{ mt: `-${PAD}px` }}><ProSignupLink /></Box>}
-
-        <Box sx={{ display: 'flex', alignItems: 'center', gap: `${PAD}px` }}>
-          <Box sx={{ flex: 1, height: '1px', background: 'rgba(var(--ink),0.12)' }} />
-          <Typography sx={{ color: 'var(--text-3)', fontSize: `${T.sub}px` }}>or</Typography>
-          <Box sx={{ flex: 1, height: '1px', background: 'rgba(var(--ink),0.12)' }} />
-        </Box>
-
-        {/* Primary: the way into SousChef Lite */}
-        <Button type="button" fullWidth onClick={onGuest} disableFocusRipple
-          sx={{ background: YELLOW, color: YELLOW_FG, borderRadius: '30px', textTransform: 'none', fontWeight: 800, fontSize: `${T.title + 3}px`, py: `${PAD * 1.5}px`,
-            '&:hover': { background: 'var(--accent-strong)' }, '&:focus-visible': { outline: '2px solid var(--fg)', outlineOffset: 2 } }}>
-          SousChef {TIER} &mdash; Guest access
-        </Button>
-        <Typography sx={{ color: 'var(--text-2)', fontSize: `${T.sub}px`, textAlign: 'center', mt: `-${PAD}px` }}>
-          No account needed. Your kitchen is saved on this device.
-        </Typography>
       </Box>
     </Box>
   )
